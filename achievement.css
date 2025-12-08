@@ -1,0 +1,367 @@
+/* --------- GLOBAL PAGE STYLING --------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: radial-gradient(circle at top, #fff7e5 0%, #f3e0b5 40%, #f7f0df 100%);
+  color: #252018;
+}
+
+.page-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 16px 60px;
+}
+
+/* --------- LOADING SCREEN --------- */
+.loading-screen {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at top, #fdf5df 0%, #f0ddba 45%, #e2c99b 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.loading-screen.hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.loader-ring {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 4px solid rgba(0, 0, 0, 0.1);
+  border-top-color: #c59b40;
+  border-right-color: #f4c76a;
+  animation: spin 1s linear infinite;
+  margin-bottom: 12px;
+}
+
+.loading-screen p {
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: #4b3a1f;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* --------- BACK BUTTON --------- */
+.back-container {
+  margin-top: 12px;
+  margin-bottom: 10px;
+}
+
+.back-btn {
+  background: linear-gradient(135deg, #f7e0ac, #e6c171);
+  border: 2px solid #5a4524;
+  padding: 10px 22px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #3f311a;
+  box-shadow: 0 3px 0 #b1914c, 0 8px 18px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.back-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+  background: linear-gradient(135deg, #fce2a8, #f1c76b);
+}
+
+.back-btn:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* --------- HEADER --------- */
+.achievement-header {
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 25px;
+}
+
+.achievement-title {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #3a2b14;
+  margin-bottom: 8px;
+  text-shadow: 0 2px 0 rgba(255, 255, 255, 0.9), 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.achievement-subtitle {
+  max-width: 620px;
+  margin: 0 auto;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #5b4a2c;
+}
+
+/* --------- FILTER BUTTONS --------- */
+.filter-container {
+  margin: 26px auto 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.filter-btn {
+  border-radius: 999px;
+  border: 1px solid #b59149;
+  padding: 8px 18px;
+  background: rgba(255, 255, 255, 0.8);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  color: #5a4524;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.filter-btn:hover {
+  background: #f6ddac;
+  transform: translateY(-1px);
+}
+
+.filter-btn.active {
+  background: linear-gradient(135deg, #cf9f3e, #f4cf79);
+  color: #2b210f;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* --------- GRID LAYOUT --------- */
+.achievement-grid {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+/* --------- CARD --------- */
+.achievement-card {
+  position: relative;
+  background: rgba(255, 253, 247, 0.9);
+  padding: 14px 14px 18px;
+  border-radius: 20px;
+  border: 1.5px solid rgba(136, 103, 46, 0.8);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+  overflow: hidden;
+  animation: fadeInUp 0.5s ease forwards;
+  opacity: 0;
+}
+
+.achievement-card.visible {
+  opacity: 1;
+}
+
+.achievement-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.25);
+  border-color: #d4a649;
+  background: rgba(255, 250, 240, 0.98);
+}
+
+/* --------- IMAGE FRAME (handles mixed orientation) --------- */
+.achievement-img-frame {
+  position: relative;
+  margin-top: 20px;
+  border-radius: 14px;
+  padding: 6px;
+  background: linear-gradient(135deg, #f7d793, #c89a3a, #f6e0b3);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.45);
+  overflow: hidden;
+}
+
+.achievement-img-frame::before {
+  content: "";
+  position: absolute;
+  inset: -40%;
+  background: conic-gradient(
+    from 0deg,
+    rgba(255, 255, 255, 0.05),
+    rgba(255, 255, 255, 0.7),
+    rgba(255, 255, 255, 0.05)
+  );
+  opacity: 0;
+  transform: rotate(0deg);
+  transition: opacity 0.4s ease;
+}
+
+.achievement-card:hover .achievement-img-frame::before {
+  opacity: 0.6;
+  animation: shimmer-rotate 1.6s linear infinite;
+}
+
+.preview-img {
+  display: block;
+  width: 100%;
+  max-height: 260px;
+  object-fit: contain; /* good for mixed orientation */
+  border-radius: 10px;
+  background: #fdf6e8;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+/* --------- SHIMMER CLASS --------- */
+.shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+/* --------- CAPTION --------- */
+.achievement-caption {
+  margin-top: 10px;
+  font-weight: 600;
+  font-size: 15px;
+  text-align: center;
+  color: #3b2d17;
+}
+
+/* --------- RIBBONS --------- */
+.ribbon {
+  position: absolute;
+  top: 0px;
+  left: -5px;
+  padding: 5px 14px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #2b1d08;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  background: linear-gradient(135deg, #f8e1a3, #d9a642);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  clip-path: polygon(0 0, 100% 0, 88% 50%, 100% 100%, 0 100%);
+}
+
+.ribbon-academic {
+  background: linear-gradient(135deg, #f5dfa6, #cfa040);
+}
+
+.ribbon-sports {
+  background: linear-gradient(135deg, #f5d7b0, #d47a33);
+}
+
+.ribbon-volunteer {
+  background: linear-gradient(135deg, #f6dcd3, #c85b54);
+}
+
+/* --------- LIGHTBOX --------- */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  display: none;
+  z-index: 999;
+}
+
+.lightbox.open {
+  display: block;
+}
+
+.lightbox-backdrop {
+  position: absolute;
+  inset: 0;
+  backdrop-filter: blur(8px);
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.lightbox-inner {
+  position: relative;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 18px 18px 16px;
+  border-radius: 18px;
+  background: radial-gradient(circle at top, #fff7e3 0%, #f1d8aa 40%, #d5b77a 80%);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  border: 2px solid #b5903e;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.close-lightbox {
+  position: absolute;
+  top: 8px;
+  right: 14px;
+  font-size: 26px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #4b3716;
+  text-shadow: 0 1px 0 #fff;
+}
+
+.close-lightbox:hover {
+  color: #000;
+}
+
+.lightbox-content {
+  max-width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+  border-radius: 12px;
+  background: #fdf6e6;
+  border: 1px solid rgba(0, 0, 0, 0.18);
+}
+
+.lightbox-caption {
+  margin-top: 10px;
+  font-size: 14px;
+  text-align: center;
+  color: #3b2a13;
+}
+
+/* --------- ANIMATIONS --------- */
+@keyframes fadeInUp {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes shimmer-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* --------- RESPONSIVE --------- */
+@media (max-width: 600px) {
+  .page-wrapper {
+    padding-inline: 10px;
+  }
+
+  .achievement-title {
+    font-size: 26px;
+  }
+
+  .achievement-subtitle {
+    font-size: 13px;
+  }
+
+  .lightbox-inner {
+    margin: 20px 12px;
+  }
+}

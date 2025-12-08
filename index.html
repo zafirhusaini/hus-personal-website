@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Zafir's Personal Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="about-me.css">
+    <link rel="stylesheet" href="experience.css">
+    <link rel="stylesheet" href="education.css">
+    <link rel="stylesheet" href="family.css">
+    <link rel="stylesheet" href="gallery.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+    
+<body style="scroll-behavior: smooth;">
+
+<!--Home Page-->
+<div> 
+        <div class="header">
+            <div class="left-header">
+                <a href="#top" class="name-left">&lt;/&gt; My Portfolio</a>
+            </div>
+            <div class="mid-header">
+                <a href="#about-me-navi">About Me</a>
+                <a href="#experience-navi">Experience</a>
+                <a href="#education-navi">Education</a>
+                <a href="#family-navi">Family</a>
+                <a href="#gallery-navi">Gallery</a>
+            </div>
+            <div class="right-header">
+                <span id="current-date"></span>
+                <br>
+                <span id="current-time"></span>
+            </div>
+        </div>
+    <div class="body-container">
+        <div class="home-container">
+            <div class="home-border">
+                <div class="aboutme-detail"></div>
+                <div class="aboutme-detail-1"><h1><b>Hello, I'm <span class="name-highlight">Hus-Zaire!</span></b></h1></div>
+                <div class="aboutme-detail-2"> <i><u>A final-year Diploma student majoring in Information Management at UiTM Segamat.</u></i></div>
+                
+                <div class="socmed-section">
+
+                    <a href="https://www.facebook.com/YourProfile" target="_blank">
+                        <button class="facebook-button">
+                        <img src="image/facebook.png" alt="Facebook">
+                        </button>
+                    </a>
+
+                    <a href="https://www.instagram.com/YourProfile" target="_blank">
+                        <button class="instagram-button">
+                        <img src="image/instagram.png" alt="Instagram">
+                        </button>
+                    </a>
+
+                    <a href="https://www.x.com/YourProfile" target="_blank">
+                        <button class="x-button">
+                        <img src="image/x.png" alt="X">
+                        </button>
+                    </a>
+                </div>
+                  <div class="audio-section">
+                    <button class="audio-btn" onclick="toggleAudio()">🎵 Play / Pause Music Background</button>
+                    <audio id="bgMusic" loop>
+                      <source src="image/audio-1.mp3" type="audio/mp3">
+                    </audio>
+                  </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--About Me-->
+<div>
+<div id="about-me-navi">
+<div class="about-me-header">About Me</div>
+</div>
+
+<div class="aboutme-section">
+
+    <div class="aboutme-left">
+        <img src="image/zafir.png" alt="Zafir Husaini Norzairee" class="aboutme-photo">
+    </div>
+
+
+    <div class="aboutme-right">
+       <table class="personal-info">
+            <tr>
+                <th>&#128100; Name:</th> 
+                <td>Zafir Husaini Norzairee</td>
+            </tr>
+            <tr>
+                <th>&#127874; Age:</th>  
+                <td>20</td>
+            </tr>
+            <tr>
+                <th>&#128197; Date of Birth:</th>  
+                <td>23<sup>rd</sup> of December 2005</td>
+            </tr>
+            <tr>
+                <th>&#127758; Place of Birth:</th> 
+                <td>Kuala Lumpur</td>
+            </tr>
+            <tr>
+                <th>&#127968; Current Residence:</th> 
+                <td>Paya Rumput, Melaka</td>
+            </tr>
+            <tr>
+                <th>&#127987; Nationality:</th>  
+                <td>Malaysian</td>
+            </tr>
+            <tr>
+                <th>&#128330; Religion:</th>  
+                <td>Islam</td>
+            </tr>
+            <tr>
+                <th>&#128102; Gender:</th>  
+                <td>Male</td>
+            </tr>
+        </table>
+
+    </div>
+</div>
+</div>
+
+<!--Experience-->
+<div>
+    <div id="experience-navi">
+    <div class="experience-page-header">Experience</div>
+    <div class="experience-page-section"></div>
+    <div class="experience-layout">
+        <div class="experience-preview"> 
+            <div class="thumbnail-row">
+                <img class="thumbnail" src="image/oppamart.jpg">
+            </div>
+                <div class="experience-grid"> 
+                        <div class="experience-info">
+                            <p class="experience-place">Oppa Mart</p>
+                            <p class="experience-duration">April 2023 - May 2023</p>
+                                <ul class="experience-descriptions">
+                                <li>&#127758; Handled customer transactions and sales.</li>
+                                <li>&#127758; Monitored product displays and restocked items.</li>
+                                <li>&#127758; Recorded daily sales and organized receipts.</li>
+                                <li>&#127758; Assisted in promotional activities.</li>
+                                </ul>
+                        </div>
+                </div>
+        </div>
+
+         <div class="experience-preview"> 
+            <div class="thumbnail-row">
+                <img class="thumbnail" src="image/jnt.png">
+            </div>
+                <div class="experience-grid"> 
+                        <div class="experience-info">
+                            <p class="experience-place">J&T Express</p>
+                            <p class="experience-duration">August 2024 - September 2024</p>
+                                <ul class="experience-description">
+                                <li>Handled parcel sorting, labeling, and delivery tracking documentation.</li>
+                                <li>Assisted customers in checking shipment status and resolving delivery issues.</li>
+                                <li>Updated shipment data in the internal system to ensure accuracy.</li>
+                                <li>Coordinated with dispatchers and drivers to improve delivery efficiency.</li>
+                                </ul>
+                        </div>
+                </div>
+        </div>
+        
+        <div class="experience-preview"> 
+            <div class="thumbnail-row">
+                <img class="thumbnail" src="image/cww.png">
+            </div>
+                <div class="experience-grid"> 
+                        <div class="experience-info">
+                            <p class="experience-place">Crown Worldwide Group</p>
+                            <p class="experience-duration">July 2025 - September 2025</p>
+                                <ul class="experience-description">
+                                    <li>Created and validated invoices for corporate relocation projects.</li>
+                                    <li>Digitized filing systems by organizing records and archiving documents.</li>
+                                    <li>Assisted in monitoring job cost sheets and purchase orders.</li>
+                                    <li>Suggested improvements for digital workflows and invoice tracking.</li>
+                                </ul>
+                        </div>
+                </div>
+        </div>
+
+        <div class="experience-preview"> 
+            <div class="thumbnail-row">
+                <img class="thumbnail" src="image/warehouse.jpg">
+            </div>
+                <div class="experience-grid"> 
+                        <div class="experience-info">
+                            <p class="experience-place">Warehouse Gig</p>
+                            <p class="experience-duration">2023 - Now</p>
+                                <ul class="experience-description">
+                                        <li>Organized incoming and outgoing stock in designated storage areas.</li>
+                                        <li>Checked product quantities and prepared daily inventory reports.</li>
+                                        <li>Maintained cleanliness and safety in the warehouse environment.</li>
+                                        <li>Supported loading and unloading activities during busy hours.</li>
+                                </ul>
+                        </div>
+                </div>
+        </div>
+        </div>
+    </div>
+</div>
+
+<!--Education-->
+<div>
+    <div id="education-navi">
+    <div class="education-page-header">Education</div>
+    
+    <div class="education-layout">
+
+        <div class="education-card">
+            <div class="education-thumbnail">
+                <img src="image/skttdijaya.jpg" alt="SK TTDI JAYA">
+            </div>
+            <div class="education-info">
+                <p class="education-place">SK PAYA RUMPUT</p>
+                <p class="education-duration">2012 – 2017</p>
+                <p class="education-program">Ujian Pentaksiran Sekolah Rendah (UPSR)</p>
+                <ol type="1">
+                    <li>Completed primary education with strong foundation in core subjects.</li>
+                    <li>Achieved excellent results in UPSR examination.</li>
+                </ol>
+            </div>
+        </div>
+
+                <div class="education-card">
+            <div class="education-thumbnail">
+                <img src="image/sra.webp" alt="SRI Al-Furqan">
+            </div>
+            <div class="education-info">
+                <p class="education-place">SRI AL-FURQAN</p>
+                <p class="education-duration">2012 – 2017</p>
+                <p class="education-program">Ujian Penilaian Kelas Kafa(UPKK)<br>Penilaian Sekolah Rendah Agama(PSRA)</p>
+                <ol type="1">
+                    <li>Passed both UPKK (Ujian Penilaian Kelas KAFA) and PSRA (Penilaian Sekolah Rendah Agama).</li>
+                    <li>Learned Arabic, Quranic recitation, and Islamic studies alongside academic subjects.</li>
+                </ol>
+            </div>
+        </div>
+
+                <div class="education-card">
+            <div class="education-thumbnail">
+                <img src="image/smkttdijaya.jpg" alt="SMK TTDI JAYA">
+            </div>
+            <div class="education-info">
+                <p class="education-place">SMK PAYA RUMPUT</p>
+                <p class="education-duration">2018 – 2023</p>
+                <p class="education-program">Sijil Pelajaran Malaysia (SPM)<br>Pentaksiran Tingkatan Tiga (PT3)</p>
+                <ol type="1">
+                    <li>Stream in Social Scienes.</li>
+                    <li>Achieving Break on PT3 (Canceled).</li>
+                    <li>Graduated with not a lot of A's on SPM.</li>
+                    <li>School representive in sports for Soccer and Rugby.</li>
+                </ol>
+            </div>
+        </div>
+
+          <div class="education-card">
+            <div class="education-thumbnail">
+                <img src="image/uitmsegamat.jpg" alt="UITM SEGAMAT">
+            </div>
+            <div class="education-info">
+                <p class="education-place"><abbr title="Universiti Teknologi MARA">UiTM</abbr> SEGAMAT</p>
+                <p class="education-duration">2023 – 2026 (Expected Graduation)</p>
+                <p class="education-program">Diploma in Information Management (SI110)</p>
+                <ol type="1">
+                    <li>Pursuing Diploma in Information Management under the Faculty of Information Management.</li>
+                    <li>Acquired knowledge in records management, database systems, and information retrieval.</li>
+                    <li>Completed internship at Crown Worldwide Group focusing on digital filing and archival systems.</li>
+                    <li>Achieving no Dean's List throughout Diploma</li>
+                </ol>
+            </div>
+            <div id="map-section">
+              <div class="map-grid">
+                <div class="map-card">
+                  <button class="map-title">UiTM Segamat</button>
+
+                  <img src="image/uitmsegamat.jpg" alt="UiTM Segamat Campus Map"
+                      usemap="#uitmMap" width="300" height="180" style="border-radius:12px; border:2px solid wheat;">
+
+                  <map name="uitmMap">
+                    <area shape="rect" coords="0,0,150,180" 
+                          href="https://www.uitm.edu.my" 
+                          target="_blank" 
+                          alt="UiTM Official Website">
+
+                    <area shape="rect" coords="150,0,300,180" 
+                          href="https://www.google.com/maps?q=UiTM+Segamat" 
+                          target="_blank" 
+                          alt="UiTM Segamat on Google Maps">
+                  </map>
+
+                  <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3986.0573670481194!2d102.72672767472766!3d2.4879643974907!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31ce2c6ce929a871%3A0xc0dfa5fe6922a589!2sUiTM%20Cawangan%20Johor%2C%20Kampus%20Segamat!5e0!3m2!1sen!2smy!4v1762437911031!5m2!1sen!2smy" 
+                    width="90%" 
+                    height="180" 
+                    style="border:0; border-radius:12px;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                  </iframe>
+                </div>
+              </div>
+            </div>
+        </div>
+                    <div class="center-button">
+                      <button onclick="window.location.href='achievement.html'" class="achieve-btn">
+                      &#10140; View Achievements
+                    </button>
+                  </div>
+    </div>
+  </div>
+</div>
+
+<!-- Family Section -->
+ <div>
+<div id="family-navi">
+<div class="family-page-header"><b>Family</b></div>
+
+<div class="family-page-section">
+  <div class="family-layout">
+    <div class="family-parents">
+      <div class="family-member" id="father">
+        <img src="image/zairi.jpg" alt="Father">
+        <p class="family-name">Norzairee Khalid Nordin</p>
+        <p class="family-role">Father</p>
+      </div>
+
+      <div class="family-member" id="mother">
+        <img src="image/anealka.jpg" alt="Mother">
+        <p class="family-name">Anealka Aziz Hussin</p>
+        <p class="family-role">Mother</p>
+      </div>
+    </div>
+
+    <div class="family-connector-up"></div>
+    <div class="family-connector-flat"></div>
+
+    <div class="family-children">
+      <div class="family-member">
+        <img src="image/zarif.jpg" alt="brother1">
+        <p class="family-name">Zarif Luqmani</p>
+        <p class="family-role">Eldest Son</p>
+      </div>
+
+      <div class="family-member">
+        <img src="image/zafri.jpg" alt="brother2">
+        <p class="family-name">Zafri Azizi</p>
+        <p class="family-role">Second Son</p>
+      </div>
+
+      <div class="family-member">
+        <img src="image/zafir-profile.jpg" alt="zafir">
+        <p class="family-name">Zafir Husaini</p>
+        <p class="family-role">Me</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+ </div>
+
+<!-- Gallery Section -->
+<div>
+<div id="gallery-navi">
+<div class="gallery-page-header">Gallery</div>
+
+<div class="gallery-page-section">
+  <div class="gallery-layout">
+
+    <!-- Image Cards -->
+    <div class="gallery-item">
+      <img src="image/gallery-image-1.jpg" alt="Gallery Image 1">
+    </div>
+
+    <div class="gallery-item">
+      <img src="image/gallery-image-2.jpg" alt="Gallery Image 2">
+    </div>
+
+    <div class="gallery-item">
+      <img src="image/gallery-image-3.jpg" alt="Gallery Image 3">
+    </div>
+
+    <div class="gallery-item">
+      <img src="image/gallery-image-4.jpg" alt="Gallery Image 4">
+    </div>
+
+    <div class="gallery-item">
+      <img src="image/gallery-image-5.jpg" alt="Gallery Image 5">
+    </div>
+
+    <div class="gallery-item">
+      <img src="image/gallery-image-6.jpg" alt="Gallery Image 6">
+    </div>
+
+        <div class="gallery-item">
+      <img src="image/gallery-image-7.jpg" alt="Gallery Image 1">
+    </div>
+
+    <div class="gallery-item">
+      <img src="image/gallery-image-8.jpg" alt="Gallery Image 2">
+    </div>
+
+    <div class="gallery-item">
+      <img src="image/gallery-image-9.jpg" alt="Gallery Image 3">
+    </div>
+
+    <div class="gallery-item">
+      <img src="image/gallery-image-10.jpg" alt="Gallery Image 4">
+    </div>
+
+    <div class="gallery-item">
+      <img src="image/gallery-image-11.jpg" alt="Gallery Image 5">
+    </div>
+
+    <div class="gallery-item">
+      <img src="image/gallery-image-12.jpg" alt="Gallery Image 6">
+    </div>
+
+        <div class="gallery-item">
+      <img src="image/gallery-image-13.jpg" alt="Gallery Image 1">
+    </div>
+
+    <div class="gallery-item">
+      <img src="image/gallery-image-14.jpg" alt="Gallery Image 2">
+    </div>
+
+    <div class="gallery-item">
+      <img src="image/gallery-image-15.jpg" alt="Gallery Image 3">
+    </div>
+
+    <div class="gallery-item">
+      <img src="image/gallery-image-16.jpg" alt="Gallery Image 4">
+    </div>
+
+    <div class="gallery-connector-up"></div>
+</div>
+
+    <!-- 🎥 Video Section at the Bottom -->
+    <div class="gallery-video-section">
+    <div class="gallery-video">
+        <video controls>
+        <source src="image/video-1.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+        </video>
+        <p class="video-caption">cat-orange-human-play</p>
+    </div>
+
+    <div class="gallery-video">
+        <video controls>
+        <source src="image/video-2.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+        </video>
+        <p class="video-caption">office-workspace</p>
+    </div>
+
+        <div class="gallery-video">
+        <video controls>
+        <source src="image/video-3.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+        </video>
+        <p class="video-caption">-low quality-cat-orange-human-plays</p>
+    </div>
+
+    </div>
+
+
+</div>
+</div>
+</div>
+
+<!-- Footer Section -->
+<div> 
+<footer class="footer-section">
+  <div class="footer-container">
+
+    <div class="footer-item">
+      <a href="mailto:zafirhusaini@yahoo.com">zafirhusaini@yahoo.com</a>
+    </div>
+
+    <div class="footer-item">
+    <p>&#9656;</p>
+    </div>
+
+    <div class="footer-item">
+      <a href="tel:+60123456789">+60 12-345 6789</a>
+    </div>
+
+    <div class="footer-item">
+    <p>&#9656;</p>
+    </div>
+
+    <div class="footer-item">
+      © 2025 Zafir Husaini Norzairee 
+    </div>
+
+    <div class="footer-item">
+    <p>&#9656;</p>
+    </div>
+
+    <div class="footer-item">
+      Website created on 6/11/2025.
+    </div>
+
+  </div>
+</footer>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+
+</html>

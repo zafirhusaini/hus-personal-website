@@ -1,0 +1,101 @@
+.family-page-header {
+  display: grid;
+  grid-template-columns: 1fr;
+  background-color: wheat;
+  border: 1px;
+  border-radius: 50px;
+  border-color: black;
+  border-style: inset;
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.family-page-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 0;
+}
+
+.family-layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+}
+
+.family-parents {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+}
+
+.family-children {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.family-member {
+  background-color: #fff8ee;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  text-align: center;
+  width: 200px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(50px);
+}
+
+.family-member img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid wheat;
+  margin-bottom: 10px;
+}
+
+.family-name {
+  font-weight: bold;
+  font-size: 18px;
+  margin: 5px 0;
+}
+
+.family-role {
+  font-size: 15px;
+  color: gray;
+}
+
+.family-connector-up {
+    margin-top: -30px;
+  width: 4px;
+  height: 70px;
+  background-color: #b78b4b;
+  border-radius: 2px;
+}
+
+.family-connector-flat {
+  width: 600px;
+  height: 4px;
+  background-color: #b78b4b;
+  border-radius: 2px;
+  margin-top: -50px;
+  margin-bottom: -30px;
+}
+
+.family-member:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 18px rgba(0,0,0,0.2);
+}
+
+.family-member.show {
+  opacity: 1;
+  transform: translateY(0);
+}

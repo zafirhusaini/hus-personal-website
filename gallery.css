@@ -1,0 +1,129 @@
+.gallery-page-header {
+  display: grid;
+  grid-template-columns: 1fr;
+  background-color: wheat;
+  border: 1px;
+  border-radius: 50px;
+  border-color: black;
+  border-style: inset;
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+/* Gallery container */
+.gallery-page-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  margin-top: 80px; 
+}
+
+/* Grid layout for images */
+.gallery-layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  width: 95vw;
+  margin-top: -70px;
+}
+
+/* Each image card */
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  background-color: #fff8ee;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: transform 0.4s ease;
+}
+
+/* Hover effect */
+.gallery-item:hover img {
+  transform: scale(1.1);
+}
+
+.gallery-item:hover {
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  transform: translateY(-5px);
+}
+
+.gallery-item {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.gallery-item.show {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.6s ease;
+}
+
+.gallery-video-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 25px;
+  margin-top: -350px; 
+  
+}
+
+.gallery-connector-up{
+  margin-left: 630px;
+  width: 4px;
+  height: 1200px;
+  background-color: #b78b4b;
+  border-radius: 2px;
+  margin-top: -1050px;
+}
+
+/* Each video card */
+.gallery-video {
+  background-color: #fff8ee;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-align: center;
+  width: 300px; /* consistent card size */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-video:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Video styling */
+.gallery-video video {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-bottom: 3px solid wheat;
+  border-radius: 15px 15px 0 0;
+  transition: transform 0.3s ease;
+}
+
+.gallery-video:hover video {
+  transform: scale(1.05);
+}
+
+/* Caption below video */
+.video-caption {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  margin: 12px 0;
+  padding-bottom: 10px;
+}

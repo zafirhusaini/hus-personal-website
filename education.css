@@ -1,0 +1,167 @@
+.education-page-header {
+  display: grid;
+  grid-template-columns: 1fr;
+  background-color: wheat;
+  border: 1px;
+  border-radius: 50px;
+  border-color: black;
+  border-style: inset;
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.map-header {
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  background-color: wheat;
+  border: 1px inset black;
+  border-radius: 50px;
+  margin-top: 50px;
+  padding: 10px 0;
+}
+
+.map-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  justify-items: center;
+  padding: 40px;
+}
+
+.map-card {
+  background-color: #fff8ee;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+  max-width: 350px;
+  text-align: center;
+}
+
+.map-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+}
+
+.map-title {
+  background-color: wheat;
+  color: black;
+  font-weight: 600;
+  border: 2px solid transparent;
+  padding: 4px 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 15px;
+}
+
+.map-title:hover {
+  border-color: black;
+  background-color: #f0e0b3;
+}
+
+.map-card iframe {
+  width: 90%;
+  height: 150px;
+  border-radius: 10px;
+  border: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.education-layout {
+  display: flex;
+  flex-direction: column;   
+  gap: 25px;
+  padding: 30px;
+  width: 95vw;
+  min-height: calc(100vh - 70px);
+  margin-top: -15px;
+}
+
+.education-card {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    background-color: #fff8ee;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    padding: 20px;
+    gap: 40px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-top: 10px;
+}
+
+.education-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+}
+
+.education-thumbnail img {
+  width: 400px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  border-color: wheat;
+  margin-right: 30px;
+  margin-left: 30px;
+}
+
+.education-info {
+  flex: 1;
+  text-align: left;
+}
+
+.education-place {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.education-duration {
+  font-size: 18px;
+  color: gray;
+  margin: 4px 0 10px 0;
+}
+
+.education-program {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.education-description {
+  line-height: 1.6;
+  font-size: 15px;
+  padding-left: 20px;
+  list-style: none;            
+}
+
+.center-button {
+  padding-top: -150px;
+  margin-top: -300px;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px; /* optional */
+}
+
+.achieve-btn {
+  padding: 10px 20px;
+  background-color: wheat;
+  border: 2px solid black;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.achieve-btn:hover {
+  background-color: black;
+  color: white;
+  transform: scale(1.05);
+}

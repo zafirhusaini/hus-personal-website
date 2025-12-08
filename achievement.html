@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Achievements</title>
+
+  <!-- Optional: use same font style as other pages -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="achievement.css">
+</head>
+
+<body>
+
+  <!-- 🔄 Loading Screen -->
+  <div class="loading-screen">
+    <div class="loader-ring"></div>
+    <p>Loading Achievements...</p>
+  </div>
+
+  <div class="page-wrapper">
+
+    <!-- 🔙 Back Button -->
+    <div class="back-container">
+      <button class="back-btn" onclick="window.history.back()">← Back to Previous Page</button>
+    </div>
+
+    <!-- 🏆 Title & Subtitle -->
+    <header class="achievement-header">
+      <h1 class="achievement-title">My Achievements</h1>
+      <p class="achievement-subtitle">
+        A collection of academic, sports, and volunteer certificates that reflect my journey and growth.
+      </p>
+    </header>
+
+    <!-- ⭐ Filter Buttons -->
+    <div class="filter-container">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="academic">Academic</button>
+      <button class="filter-btn" data-filter="sports">Sports</button>
+      <button class="filter-btn" data-filter="volunteer">Volunteer</button>
+    </div>
+
+    <!-- 🧾 Achievement Grid -->
+    <section class="achievement-grid">
+
+      <!-- Example cards – duplicate & change src/caption/category as needed -->
+
+      <article class="achievement-card" data-category="academic">
+        <div class="ribbon ribbon-academic">Academic</div>
+        <div class="achievement-img-frame shimmer">
+          <img src="image/achievement-upsr.jpg" alt="UPSR Certificate"
+               class="preview-img"
+               data-caption="UPSR Excellence Certificate – Primary school academic achievement.">
+        </div>
+        <p class="achievement-caption">UPSR Excellence Certificate</p>
+      </article>
+
+            <article class="achievement-card" data-category="academic">
+        <div class="ribbon ribbon-academic">Academic</div>
+        <div class="achievement-img-frame shimmer">
+          <img src="image/achievement-psra.webp" alt="PSRA Certificate"
+               class="preview-img"
+               data-caption="PSRA Excellence Certificate – Primary school academic achievement.">
+        </div>
+        <p class="achievement-caption">PSRA Excellence Certificate</p>
+      </article>
+
+            <article class="achievement-card" data-category="academic">
+        <div class="ribbon ribbon-academic">Academic</div>
+        <div class="achievement-img-frame shimmer">
+          <img src="image/achievement-spm.png" alt="SPM Certificate"
+               class="preview-img"
+               data-caption="SPM Excellence Certificate – Secondary school academic achievement.">
+        </div>
+        <p class="achievement-caption">SPM Excellence Certificate</p>
+      </article>
+
+      <article class="achievement-card" data-category="sports">
+        <div class="ribbon ribbon-sports">Sports</div>
+        <div class="achievement-img-frame shimmer">
+          <img src="image/achievement-bola.webp" alt="Football School Representive"
+               class="preview-img"
+               data-caption="Sports Day Participation – Recognition for active involvement in school sports events.">
+        </div>
+        <p class="achievement-caption">Football School Representive</p>
+      </article>
+
+            <article class="achievement-card" data-category="sports">
+        <div class="ribbon ribbon-sports">Sports</div>
+        <div class="achievement-img-frame shimmer">
+          <img src="image/achievement-ragbi.webp" alt="Rugby School Representive"
+               class="preview-img"
+               data-caption="Sports Day Participation – Recognition for active involvement in school sports events.">
+        </div>
+        <p class="achievement-caption">Rugby School Representive</p>
+      </article>
+
+      <article class="achievement-card" data-category="volunteer">
+        <div class="ribbon ribbon-volunteer">Volunteer</div>
+        <div class="achievement-img-frame shimmer">
+          <img src="image/achievement-komunuti.jpg" alt="Volunteer Program Certificate"
+               class="preview-img"
+               data-caption="Volunteer Program – Contribution to community and social activities.">
+        </div>
+        <p class="achievement-caption">Volunteer Program Certificate</p>
+      </article>
+
+      <article class="achievement-card" data-category="academic">
+        <div class="ribbon ribbon-academic">Academic</div>
+        <div class="achievement-img-frame shimmer">
+          <img src="image/achievement-dekan.webp" alt="Competition Award"
+               class="preview-img"
+               data-caption="Competition Award – Achievement in school-level academic competition.">
+        </div>
+        <p class="achievement-caption">Dean's List Award</p>
+      </article>
+
+      <!-- Add more cards here by copying the <article> block -->
+    </section>
+  </div>
+
+  <!-- 🔍 Lightbox Preview -->
+  <div id="lightbox" class="lightbox">
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-inner">
+      <span class="close-lightbox">&times;</span>
+      <img id="lightbox-img" class="lightbox-content" alt="Certificate preview">
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="achievement.js"></script>
+</body>
+
+</html>
